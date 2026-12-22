@@ -7,15 +7,19 @@ DISPLAY_DAYS = CLASS_DAYS
 
 
 SPECIAL_DATES = [
-    (datetime.datetime(2025, 9, 1), 'Labor Day: no classes.'),
-    (datetime.datetime(2025, 10, 13), 'Indigenous Peoples\' Day: no classes.'),
-    (datetime.datetime(2025, 10, 14), 'Fall Break: no classes.'),
-    (datetime.datetime(2025, 10, 28), 'Tanner Conference: no classes.'),
-    (datetime.datetime(2025, 11, 26), 'Thanksgiving Break: no classes.'),    
-    (datetime.datetime(2025, 11, 27), 'Thanksgiving Break: no classes.'),    
-    (datetime.datetime(2025, 11, 28), 'Thanksgiving Break: no classes.'),    
-    (datetime.datetime(2025, 12, 11), 'Reading Period Begins.'),    
-    (datetime.datetime(2025, 12, 15), 'Final Exam Period Begins.'),    
+    (datetime.datetime(2026, 1, 19), 'Martin Luther King Jr. Day: no classes'),
+    (datetime.datetime(2026, 2, 16), 'President\'s Day: no classes'),
+    (datetime.datetime(2026, 2, 17), 'Substitute Day: Monday Schedule'),
+    (datetime.datetime(2026, 3, 16), 'Spring Break: no classes'),
+    (datetime.datetime(2026, 3, 17), 'Spring Break: no classes'),
+    (datetime.datetime(2026, 3, 18), 'Spring Break: no classes'),
+    (datetime.datetime(2026, 3, 19), 'Spring Break: no classes'),
+    (datetime.datetime(2026, 3, 20), 'Spring Break: no classes'),
+    (datetime.datetime(2026, 4, 15), 'Ruhlman Conference: no classes'),
+    (datetime.datetime(2026, 4, 20), 'Patriot\'s Day: no classes'),
+    (datetime.datetime(2026, 4, 30), 'Substitute Day: Monday Schedule'),
+    (datetime.datetime(2026, 5, 1), 'Reading Period Begins.'),
+    (datetime.datetime(2026, 5, 5), 'Final Exam Period Begins.'),
 ]
 
 
