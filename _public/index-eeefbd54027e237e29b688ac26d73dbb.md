@@ -2,7 +2,7 @@
 
 ```{admonition} Update!
 :class: danger
-If you're interested in taking CS 345 in Spring 2027, please fill out [this form](https://docs.google.com/forms/d/e/1FAIpQLSfuyXKLpAW4Gn4iy7CaeQlEPM5lDrJVMuo3KQRjjLzoEeAq5g/viewform?usp=dialog) form before **October 30th at midnight** for optimal consideration. If you missed the deadline, please go ahead and fill out the form **anyways** and you will be added to the waitlist!
+If you're interested in taking CS 345 in Spring 2027, please fill out [this form](https://docs.google.com/forms/d/e/1FAIpQLSfuyXKLpAW4Gn4iy7CaeQlEPM5lDrJVMuo3KQRjjLzoEeAq5g/viewform?usp=dialog) before **October 30th at midnight** for optimal consideration. If you missed the deadline, please go ahead and fill out the form **anyways** and you will be added to the waitlist!
 ```
 
 ```{admonition} Notice!
