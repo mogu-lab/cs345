@@ -7,10 +7,7 @@
 
 ## Late Policy
 
-**Deadlines.** The assignment due dates are listed in the course schedule. Please read the due dates carefully, since assignments are often due the **night before their listing**.
-
-**Checkpoints.** Every assignment is broken into pieces, which we expect you to submit on the due dates listed on the course schedule. These checkpoints are there to help *you*: they will help you make sure you stay on top of the material, and they will help us know if, in general, any topics need reinforcement. We're looking for *completeness* in your checkpoint submissions; that is, you need to show that you meaningfully attempted to solve *every problem* in the checkpoint, or indicate that you've chatted with a member of the course staff about that problem (including what you've learned from them). Checkpoints are not graded, but if students are not submitting complete checkpoints, we will start *actually grading them* for completeness. 
-
+**Deadlines.** The assignment due dates are listed in the course schedule. Assignments are due on Gradescope by **9pm on the day they are listed**.
 
 **Late Passes.** From our experience, we know that it's difficult to learn new material in class while working on homework on older material. Because of this, we specifically designed the class so that homework topics are always current with the class material. We expect that this will help everyone stay on top of the material. However, for this design to work, we ask for your help in ensuring you don't fall behind. Come talk to us if you have questions or concerns!
 
@@ -20,8 +17,6 @@ We nonetheless offer every student **3 x 24-hour late passes**.
 * Late passes are not transferable, reusable, or divisible.
 * After your late pass budget is exhausted, each additional 24-hour delay in assignment submission is assessed a late penalty that subtracts 10% of the maximum assignment grade from your awarded grade on that assignment.
 * To use a late day, you must fill out [this form](https://docs.google.com/forms/d/e/1FAIpQLSdd3QL7xho43DfZMmp8y9gXX5ZrqMvCde_dY1dGlSdrE7j4GQ/viewform?usp=dialog) **before the assignment deadline**.
-
-Note: late passes **cannot be used for checkpoint** submissions. 
 
 **Extenuating Circumstances.** In cases of extenuating circumstances, please reach out to your instructor *and* [class dean](https://www1.wellesley.edu/advising/classdeans) so we can, together, work out alternative arrangements.
 
@@ -108,7 +103,7 @@ We reserve the right to adjust these grade boundaries when computing your **fina
 Recall that the minimum grade to earn credit under credit/no credit grading is C. The minimum grade to pass and earn credit under normal letter grading is D.
 
 
-**Regrading.** If you feel like we've made a mistake in grading your homework or exam, please let us know! However, we ask that you do this **within 1 week** of having received feedback. Regrade requests will not be considered over a week after.
+**Regrade Requests.** If you feel like we've made a mistake in grading your homework or exam, please let us know! However, we ask that you do this **within 1 week** of having received feedback. Regrade requests will **not be considered** over a week after.
 
 
 **Extra Credit.** Problems labeled "extra credit" will be factored in at the end of the semester. We do not disclose a priori how these will affect your grade, though you can expect they will be especially helpful for students on the border between two grades.
