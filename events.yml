@@ -183,7 +183,7 @@ events:
   - month: "March"
     day: "17"
     day-of-week: "Wednesday"
-    topic:
+    topic: "Lab"
     due:
     released:
     pre-class:
@@ -191,7 +191,7 @@ events:
   - month: "March"
     day: "18"
     day-of-week: "Thursday"
-    topic:
+    topic: "Final Projects Information Session"
     due: "HW8 by 9pm on Gradescope"
     released: "HW9"
     pre-class:
@@ -226,7 +226,7 @@ events:
   - month: "March"
     day: "29"
     day-of-week: "Monday"
-    topic:
+    topic: "Markov Chain Monte Carlo (MCMC)"
     due:
     released:
     pre-class:
@@ -234,7 +234,7 @@ events:
   - month: "March"
     day: "31"
     day-of-week: "Wednesday"
-    topic:
+    topic: "Lab"
     due:
     released:
     pre-class:
@@ -242,9 +242,9 @@ events:
   - month: "April"
     day: "01"
     day-of-week: "Thursday"
-    topic:
+    topic: "The Ethics of Approximate Inference"
     due: "HW9 by 9pm on Gradescope"
-    released: "HW10"
+    released:
     pre-class:
 
   - month: "April"
@@ -267,8 +267,8 @@ events:
     day: "08"
     day-of-week: "Thursday"
     topic:
-    due: "HW10 by 9pm on Gradescope"
-    released: "HW11"
+    due:
+    released:
     pre-class:
 
   - month: "April"
@@ -292,8 +292,8 @@ events:
     day: "15"
     day-of-week: "Thursday"
     topic:
-    due: "HW11 by 9pm on Gradescope"
-    released: "HW12"
+    due:
+    released:
     pre-class:
 
   - month: "April"
@@ -317,8 +317,8 @@ events:
     day: "22"
     day-of-week: "Thursday"
     topic:
-    due: "HW12 by 9pm on Gradescope"
-    released: "HW13"
+    due:
+    released:
     pre-class:
 
   - month: "April"
@@ -341,7 +341,7 @@ events:
     day: "29"
     day-of-week: "Thursday"
     topic:
-    due: "HW13 by 9pm on Gradescope"
+    due:
     released:
     pre-class:
 
