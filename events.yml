@@ -127,7 +127,7 @@ events:
   - month: "March"
     day: "01"
     day-of-week: "Monday"
-    topic:
+    topic: "Opening the Black Box of Inference"
     due:
     released:
     pre-class:
@@ -135,7 +135,7 @@ events:
   - month: "March"
     day: "03"
     day-of-week: "Wednesday"
-    topic:
+    topic: "Lab"
     due:
     released:
     pre-class:
@@ -143,7 +143,7 @@ events:
   - month: "March"
     day: "04"
     day-of-week: "Thursday"
-    topic:
+    topic: "Variational Inference for Latent Variable Models (VAEs)"
     due: "HW6 by 9pm on Gradescope"
     released: "HW7"
     pre-class:
@@ -151,7 +151,7 @@ events:
   - month: "March"
     day: "08"
     day-of-week: "Monday"
-    topic:
+    topic: "Lab"
     due:
     released:
     pre-class:
@@ -159,7 +159,7 @@ events:
   - month: "March"
     day: "10"
     day-of-week: "Wednesday"
-    topic:
+    topic: "Lab"
     due:
     released:
     pre-class:
@@ -167,7 +167,7 @@ events:
   - month: "March"
     day: "11"
     day-of-week: "Thursday"
-    topic:
+    topic: "Variational Inference for Bayesian Models"
     due: "HW7 by 9pm on Gradescope"
     released: "HW8"
     pre-class:
@@ -175,7 +175,7 @@ events:
   - month: "March"
     day: "15"
     day-of-week: "Monday"
-    topic:
+    topic: "Lab"
     due:
     released:
     pre-class:
