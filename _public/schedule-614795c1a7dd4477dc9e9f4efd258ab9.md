@@ -30,53 +30,97 @@ We may adapt the course schedule to accommodate your learning!
         <ul class="day_agenda">
           <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
           <li><span class="tag due_tag">Due:</span><span>HW1 by 9pm on Gradescope</span></li>
+          <li><span class="tag released_tag">Released:</span><span>HW2</span></li>
         </ul>
       </td>
     </tr>
     <tr class="col_headers light_row">
       <td class="normalday new_month"><span class="date_label date_label_day">01</span><span class="date_label date_label_month">February</span>
-        <ul class="day_agenda"></ul>
+        <ul class="day_agenda">
+          <li><span class="tag topic_tag">Topic:</span><span>Gaussian Mixture Models (Clustering) [<a href="https://docs.google.com/presentation/d/1Vpr-FbNa9I14K5j3bktcuRM_aJDKy5KtScplFa6T2Ew/edit?usp=share_link">slides</a>]</span></li>
+          <li><span class="tag preclass_tag">Pre-Class:</span><span>Read corresponding chapter; prepare questions to ask in class.</span></li>
+        </ul>
       </td>
       <td class="normalday"><span class="date_label date_label_day">03</span><span class="date_label date_label_month">February</span>
-        <ul class="day_agenda"></ul>
+        <ul class="day_agenda">
+          <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
+        </ul>
       </td>
       <td class="normalday"><span class="date_label date_label_day">04</span><span class="date_label date_label_month">February</span>
-        <ul class="day_agenda"></ul>
+        <ul class="day_agenda">
+          <li><span class="tag topic_tag">Topic:</span><span>Factor Analysis (Dimensionality Reduction) [<a href="https://docs.google.com/presentation/d/1PcX_i6a__By40BB2-udb1wRgPgpW7z2hMdqiSf_H7jg/edit?usp=share_link">slides</a>]</span></li>
+          <li><span class="tag preclass_tag">Pre-Class:</span><span>Read corresponding chapter; prepare questions to ask in class.</span></li>
+          <li><span class="tag due_tag">Due:</span><span>HW2 by 9pm on Gradescope</span></li>
+          <li><span class="tag released_tag">Released:</span><span>HW3</span></li>
+        </ul>
       </td>
     </tr>
     <tr class="col_headers light_row">
       <td class="normalday"><span class="date_label date_label_day">08</span><span class="date_label date_label_month">February</span>
-        <ul class="day_agenda"></ul>
+        <ul class="day_agenda">
+          <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
+        </ul>
       </td>
       <td class="normalday"><span class="date_label date_label_day">10</span><span class="date_label date_label_month">February</span>
-        <ul class="day_agenda"></ul>
+        <ul class="day_agenda">
+          <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
+        </ul>
       </td>
       <td class="normalday"><span class="date_label date_label_day">11</span><span class="date_label date_label_month">February</span>
-        <ul class="day_agenda"></ul>
+        <ul class="day_agenda">
+          <li><span class="tag topic_tag">Topic:</span><span>The Ethics of Generative Models in Sociotechnical Systems [<a href="https://docs.google.com/presentation/d/18GT8Ja3d8dEh1E7BAbHMzIbEPSXfA29-LFg2r3-zR20/edit?usp=sharing">slides</a>]</span></li>
+          <li><span class="tag preclass_tag">Pre-Class:</span><span><ul>
+<li>Complete <strong>all readings</strong> listed in the corresponding chapter.</li>
+<li>Answer the corresponding questions to prepare for class discussions.</li>
+</ul></span></li>
+          <li><span class="tag due_tag">Due:</span><span>HW3 by 9pm on Gradescope</span></li>
+          <li><span class="tag released_tag">Released:</span><span>HW4</span></li>
+        </ul>
       </td>
     </tr>
     <tr class="col_headers light_row">
       <td class="holiday"><span class="date_label date_label_day">15</span><span class="date_label date_label_month">February</span>
         <ul class="day_agenda">
-          <li><span class="day_note">Presidents' Day: no classes. Monday schedule on Tuesday.</span></li>
+          <li><span class="day_note">Presidents' Day: no classes. Monday schedule meets on Tuesday, Feb 16.</span></li>
+          <li><span class="tag topic_tag">Topic:</span><span>Priors and Posteriors [<a href="https://docs.google.com/presentation/d/1Q3Gepq-S2tbFYtxdAqrRqZCykvtDv8_VnFZ62MyQn_0/edit?usp=share_link">slides</a>] (meets Tuesday, Feb 16)</span></li>
+          <li><span class="tag preclass_tag">Pre-Class:</span><span>Read corresponding chapter; prepare questions to ask in class.</span></li>
         </ul>
       </td>
       <td class="normalday"><span class="date_label date_label_day">17</span><span class="date_label date_label_month">February</span>
-        <ul class="day_agenda"></ul>
+        <ul class="day_agenda">
+          <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
+        </ul>
       </td>
       <td class="normalday"><span class="date_label date_label_day">18</span><span class="date_label date_label_month">February</span>
-        <ul class="day_agenda"></ul>
+        <ul class="day_agenda">
+          <li><span class="tag topic_tag">Topic:</span><span>Posterior Predictives [<a href="https://docs.google.com/presentation/d/1NTByyWkycaBWhUbkSrjFBueWvv3gKJafuAXbbmDr3g4/edit?usp=share_link">slides</a>]</span></li>
+          <li><span class="tag preclass_tag">Pre-Class:</span><span>Read corresponding chapter; prepare questions to ask in class.</span></li>
+          <li><span class="tag due_tag">Due:</span><span>HW4 by 9pm on Gradescope</span></li>
+          <li><span class="tag released_tag">Released:</span><span>HW5</span></li>
+        </ul>
       </td>
     </tr>
     <tr class="col_headers light_row">
       <td class="normalday"><span class="date_label date_label_day">22</span><span class="date_label date_label_month">February</span>
-        <ul class="day_agenda"></ul>
+        <ul class="day_agenda">
+          <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
+        </ul>
       </td>
       <td class="normalday"><span class="date_label date_label_day">24</span><span class="date_label date_label_month">February</span>
-        <ul class="day_agenda"></ul>
+        <ul class="day_agenda">
+          <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
+        </ul>
       </td>
       <td class="normalday"><span class="date_label date_label_day">25</span><span class="date_label date_label_month">February</span>
-        <ul class="day_agenda"></ul>
+        <ul class="day_agenda">
+          <li><span class="tag topic_tag">Topic:</span><span>The Ethics of Uncertainty and Interpretability in Human-AI Systems [<a href="https://docs.google.com/presentation/d/1JVEn6o7QxuD2RZsXzSzTmDPV2sIYkAZc6qiPsYtSNWg/edit?usp=share_link">slides</a>]</span></li>
+          <li><span class="tag preclass_tag">Pre-Class:</span><span><ul>
+<li>Complete <strong>all readings</strong> listed in the corresponding chapter.</li>
+<li>Answer the corresponding questions to prepare for class discussions.</li>
+</ul></span></li>
+          <li><span class="tag due_tag">Due:</span><span>HW5 by 9pm on Gradescope</span></li>
+          <li><span class="tag released_tag">Released:</span><span>HW6</span></li>
+        </ul>
       </td>
     </tr>
     <tr class="col_headers light_row">
@@ -87,7 +131,10 @@ We may adapt the course schedule to accommodate your learning!
         <ul class="day_agenda"></ul>
       </td>
       <td class="normalday"><span class="date_label date_label_day">04</span><span class="date_label date_label_month">March</span>
-        <ul class="day_agenda"></ul>
+        <ul class="day_agenda">
+          <li><span class="tag due_tag">Due:</span><span>HW6 by 9pm on Gradescope</span></li>
+          <li><span class="tag released_tag">Released:</span><span>HW7</span></li>
+        </ul>
       </td>
     </tr>
     <tr class="col_headers light_row">
@@ -98,7 +145,10 @@ We may adapt the course schedule to accommodate your learning!
         <ul class="day_agenda"></ul>
       </td>
       <td class="normalday"><span class="date_label date_label_day">11</span><span class="date_label date_label_month">March</span>
-        <ul class="day_agenda"></ul>
+        <ul class="day_agenda">
+          <li><span class="tag due_tag">Due:</span><span>HW7 by 9pm on Gradescope</span></li>
+          <li><span class="tag released_tag">Released:</span><span>HW8</span></li>
+        </ul>
       </td>
     </tr>
     <tr class="col_headers light_row">
@@ -109,7 +159,10 @@ We may adapt the course schedule to accommodate your learning!
         <ul class="day_agenda"></ul>
       </td>
       <td class="normalday"><span class="date_label date_label_day">18</span><span class="date_label date_label_month">March</span>
-        <ul class="day_agenda"></ul>
+        <ul class="day_agenda">
+          <li><span class="tag due_tag">Due:</span><span>HW8 by 9pm on Gradescope</span></li>
+          <li><span class="tag released_tag">Released:</span><span>HW9</span></li>
+        </ul>
       </td>
     </tr>
     <tr class="col_headers light_row">
@@ -137,7 +190,10 @@ We may adapt the course schedule to accommodate your learning!
         <ul class="day_agenda"></ul>
       </td>
       <td class="normalday new_month"><span class="date_label date_label_day">01</span><span class="date_label date_label_month">April</span>
-        <ul class="day_agenda"></ul>
+        <ul class="day_agenda">
+          <li><span class="tag due_tag">Due:</span><span>HW9 by 9pm on Gradescope</span></li>
+          <li><span class="tag released_tag">Released:</span><span>HW10</span></li>
+        </ul>
       </td>
     </tr>
     <tr class="col_headers light_row">
@@ -148,7 +204,10 @@ We may adapt the course schedule to accommodate your learning!
         <ul class="day_agenda"></ul>
       </td>
       <td class="normalday"><span class="date_label date_label_day">08</span><span class="date_label date_label_month">April</span>
-        <ul class="day_agenda"></ul>
+        <ul class="day_agenda">
+          <li><span class="tag due_tag">Due:</span><span>HW10 by 9pm on Gradescope</span></li>
+          <li><span class="tag released_tag">Released:</span><span>HW11</span></li>
+        </ul>
       </td>
     </tr>
     <tr class="col_headers light_row">
@@ -161,7 +220,10 @@ We may adapt the course schedule to accommodate your learning!
         </ul>
       </td>
       <td class="normalday"><span class="date_label date_label_day">15</span><span class="date_label date_label_month">April</span>
-        <ul class="day_agenda"></ul>
+        <ul class="day_agenda">
+          <li><span class="tag due_tag">Due:</span><span>HW11 by 9pm on Gradescope</span></li>
+          <li><span class="tag released_tag">Released:</span><span>HW12</span></li>
+        </ul>
       </td>
     </tr>
     <tr class="col_headers light_row">
@@ -174,7 +236,10 @@ We may adapt the course schedule to accommodate your learning!
         <ul class="day_agenda"></ul>
       </td>
       <td class="normalday"><span class="date_label date_label_day">22</span><span class="date_label date_label_month">April</span>
-        <ul class="day_agenda"></ul>
+        <ul class="day_agenda">
+          <li><span class="tag due_tag">Due:</span><span>HW12 by 9pm on Gradescope</span></li>
+          <li><span class="tag released_tag">Released:</span><span>HW13</span></li>
+        </ul>
       </td>
     </tr>
     <tr class="col_headers light_row">
@@ -185,7 +250,9 @@ We may adapt the course schedule to accommodate your learning!
         <ul class="day_agenda"></ul>
       </td>
       <td class="normalday"><span class="date_label date_label_day">29</span><span class="date_label date_label_month">April</span>
-        <ul class="day_agenda"></ul>
+        <ul class="day_agenda">
+          <li><span class="tag due_tag">Due:</span><span>HW13 by 9pm on Gradescope</span></li>
+        </ul>
       </td>
     </tr>
     <tr class="col_headers light_row">
