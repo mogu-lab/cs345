@@ -43,10 +43,14 @@ project:
     - title: Assignments
       children: []
     - file: hw-instructions.md
+    - title: Homework 2
+      url: https://deepnote.com/workspace/CS-345-310c9b73-880a-47f6-bf25-ce4447f74107/project/Homework-2-Gaussian-Mixture-Models-Clustering-15660bc1-a0bf-4a84-8fcc-85c6533459a5/notebook/HW-89d86d7bff274385a6b7a1e061918863?utm_source=share-modal&utm_medium=product-shared-content&utm_campaign=notebook&utm_content=15660bc1-a0bf-4a84-8fcc-85c6533459a5
+    - title: Homework 3
+      url: https://deepnote.com/workspace/CS-345-310c9b73-880a-47f6-bf25-ce4447f74107/project/Homework-3-Factor-Analysis-Dimensionality-Reduction-0d20529f-bb70-431a-bb54-0632f8f91b82/notebook/Part-A-4b12ad2902384383a243e42b3bfc3da0?utm_source=share-modal&utm_medium=product-shared-content&utm_campaign=notebook&utm_content=0d20529f-bb70-431a-bb54-0632f8f91b82
+    - title: Homework 4
+      url: https://deepnote.com/workspace/CS-345-310c9b73-880a-47f6-bf25-ce4447f74107/project/Homework-4-Priors-and-Posteriors-ccb0ef5e-a1d1-4ca6-98fd-290500907729/notebook/HW-402ec36b966240939fcdf187b6ac5165?utm_source=share-modal&utm_medium=product-shared-content&utm_campaign=notebook&utm_content=ccb0ef5e-a1d1-4ca6-98fd-290500907729
     - title: Homework 5
-      url: https://deepnote.com/workspace/cs-345-310c9b73-880a-47f6-bf25-ce4447f74107/project/Homework-5-Generative-Models-0d20529f-bb70-431a-bb54-0632f8f91b82?utm_content=0d20529f-bb70-431a-bb54-0632f8f91b82
-    - title: Homework 6
-      url: https://deepnote.com/workspace/cs-345-310c9b73-880a-47f6-bf25-ce4447f74107/project/Homework-6-Bayesian-Models-3eea7ffa-b4f0-46de-b252-15fcebfec2f1?utm_content=3eea7ffa-b4f0-46de-b252-15fcebfec2f1
+      url: https://deepnote.com/workspace/CS-345-310c9b73-880a-47f6-bf25-ce4447f74107/project/Homework-5-Posterior-Predictives-3eea7ffa-b4f0-46de-b252-15fcebfec2f1/notebook/Part-A-71da9ee340be4006858a26b1075e6ee5?utm_source=share-modal&utm_medium=product-shared-content&utm_campaign=notebook&utm_content=3eea7ffa-b4f0-46de-b252-15fcebfec2f1
     - title: Homework 7
       url: https://drive.google.com/drive/folders/1JP8d7OAeiw-Ff7cUhtMUBXRg-y2qkUMt?usp=sharing
 

@@ -250,7 +250,7 @@ events:
   - month: "April"
     day: "05"
     day-of-week: "Monday"
-    topic:
+    topic: "TBD"
     due:
     released:
     pre-class:
@@ -258,7 +258,7 @@ events:
   - month: "April"
     day: "07"
     day-of-week: "Wednesday"
-    topic:
+    topic: "TBD"
     due:
     released:
     pre-class:
@@ -266,7 +266,7 @@ events:
   - month: "April"
     day: "08"
     day-of-week: "Thursday"
-    topic:
+    topic: "TBD"
     due:
     released:
     pre-class:
@@ -274,7 +274,7 @@ events:
   - month: "April"
     day: "12"
     day-of-week: "Monday"
-    topic:
+    topic: "TBD"
     due:
     released:
     pre-class:
@@ -291,7 +291,7 @@ events:
   - month: "April"
     day: "15"
     day-of-week: "Thursday"
-    topic:
+    topic: "TBD"
     due:
     released:
     pre-class:
@@ -308,7 +308,7 @@ events:
   - month: "April"
     day: "21"
     day-of-week: "Wednesday"
-    topic:
+    topic: "TBD"
     due:
     released:
     pre-class:
@@ -316,7 +316,7 @@ events:
   - month: "April"
     day: "22"
     day-of-week: "Thursday"
-    topic:
+    topic: "TBD"
     due:
     released:
     pre-class:
@@ -324,7 +324,7 @@ events:
   - month: "April"
     day: "26"
     day-of-week: "Monday"
-    topic:
+    topic: "TBD"
     due:
     released:
     pre-class:
@@ -332,7 +332,7 @@ events:
   - month: "April"
     day: "28"
     day-of-week: "Wednesday"
-    topic:
+    topic: "TBD"
     due:
     released:
     pre-class:
@@ -340,7 +340,7 @@ events:
   - month: "April"
     day: "29"
     day-of-week: "Thursday"
-    topic:
+    topic: "TBD"
     due:
     released:
     pre-class:
@@ -348,7 +348,7 @@ events:
   - month: "May"
     day: "03"
     day-of-week: "Monday"
-    topic:
+    topic: "TBD"
     due:
     released:
     pre-class:
@@ -356,7 +356,7 @@ events:
   - month: "May"
     day: "05"
     day-of-week: "Wednesday"
-    topic:
+    topic: "TBD"
     due:
     released:
     pre-class:
