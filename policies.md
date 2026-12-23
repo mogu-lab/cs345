@@ -7,7 +7,7 @@
 
 ## Late Policy
 
-**Deadlines.** The assignment due dates are listed in the course schedule. Assignments are due on Gradescope by **9pm on the day they are listed**.
+**Deadlines.** The assignment due dates are listed in the course schedule.
 
 **Late Passes.** From our experience, we know that it's difficult to learn new material in class while working on homework on older material. Because of this, we specifically designed the class so that homework topics are always current with the class material. We expect that this will help everyone stay on top of the material. However, for this design to work, we ask for your help in ensuring you don't fall behind. Come talk to us if you have questions or concerns!
 
