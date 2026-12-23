@@ -9,7 +9,7 @@
 
 **Deadlines.** The assignment due dates are listed in the course schedule. Please read the due dates carefully, since assignments are often due the **night before their listing**.
 
-**Checkpoints.** Every assignment is broken into pieces, which we expect you to submit on the due dates listed on the course schedule. These checkpoints are there to help *you*: they will help you make sure you stay on top of the material, and they will help us know if, in general, any topics need reinforcements. We're looking for *completeness* in your checkpoint submissions; that is, you need to show that you meaningfully attempted to solve *every problem* in the checkpoint, or indicate that you've chatted with a member of the course staff about that problem (including what you've learned from them). Checkpoints are not graded, but if students are not submitting complete checkpoints, we will start *actually grading them* for completeness. 
+**Checkpoints.** Every assignment is broken into pieces, which we expect you to submit on the due dates listed on the course schedule. These checkpoints are there to help *you*: they will help you make sure you stay on top of the material, and they will help us know if, in general, any topics need reinforcement. We're looking for *completeness* in your checkpoint submissions; that is, you need to show that you meaningfully attempted to solve *every problem* in the checkpoint, or indicate that you've chatted with a member of the course staff about that problem (including what you've learned from them). Checkpoints are not graded, but if students are not submitting complete checkpoints, we will start *actually grading them* for completeness. 
 
 
 **Late Passes.** From our experience, we know that it's difficult to learn new material in class while working on homework on older material. Because of this, we specifically designed the class so that homework topics are always current with the class material. We expect that this will help everyone stay on top of the material. However, for this design to work, we ask for your help in ensuring you don't fall behind. Come talk to us if you have questions or concerns!
@@ -47,7 +47,7 @@ In the meantime, we ask you to follow the guidelines below:
   * You can test your knowledge of the material.
   * Use it as an aid to understanding concepts from class.
 
-  > Note, however, that for these use cases, you **may not paste in course material and homework.** This is because the course materials were created by the instructor and are a violation of their copyright.
+  > Note, however, that for these use cases, you **may not paste in course material and homework.** This is because the course materials were created by the instructor and doing so is a violation of their copyright.
 
 * To make sure the use of Generative AI does not compromise your learning experience, you are **not allowed** to use it to:
   * Generate code of any kind.
