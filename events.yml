@@ -20,21 +20,21 @@ events:
     day-of-week: "Thursday"
     topic: "Lab"
     due: "HW1 by 9pm on Gradescope"
-    released:
+    released: "HW2"
     pre-class:
 
   - month: "February"
     day: "01"
     day-of-week: "Monday"
-    topic:
+    topic: "Gaussian Mixture Models (Clustering) [[slides](https://docs.google.com/presentation/d/1Vpr-FbNa9I14K5j3bktcuRM_aJDKy5KtScplFa6T2Ew/edit?usp=share_link)]"
     due:
     released:
-    pre-class:
+    pre-class: "Read corresponding chapter; prepare questions to ask in class."
 
   - month: "February"
     day: "03"
     day-of-week: "Wednesday"
-    topic:
+    topic: "Lab"
     due:
     released:
     pre-class:
@@ -42,15 +42,15 @@ events:
   - month: "February"
     day: "04"
     day-of-week: "Thursday"
-    topic:
-    due:
-    released:
-    pre-class:
+    topic: "Factor Analysis (Dimensionality Reduction) [[slides](https://docs.google.com/presentation/d/1PcX_i6a__By40BB2-udb1wRgPgpW7z2hMdqiSf_H7jg/edit?usp=share_link)]"
+    due: "HW2 by 9pm on Gradescope"
+    released: "HW3"
+    pre-class: "Read corresponding chapter; prepare questions to ask in class."
 
   - month: "February"
     day: "08"
     day-of-week: "Monday"
-    topic:
+    topic: "Lab"
     due:
     released:
     pre-class:
@@ -58,7 +58,7 @@ events:
   - month: "February"
     day: "10"
     day-of-week: "Wednesday"
-    topic:
+    topic: "Lab"
     due:
     released:
     pre-class:
@@ -66,24 +66,26 @@ events:
   - month: "February"
     day: "11"
     day-of-week: "Thursday"
-    topic:
-    due:
-    released:
-    pre-class:
+    topic: "The Ethics of Generative Models in Sociotechnical Systems [[slides](https://docs.google.com/presentation/d/18GT8Ja3d8dEh1E7BAbHMzIbEPSXfA29-LFg2r3-zR20/edit?usp=sharing)]"
+    due: "HW3 by 9pm on Gradescope"
+    released: "HW4"
+    pre-class: |
+      * Complete **all readings** listed in the corresponding chapter.
+      * Answer the corresponding questions to prepare for class discussions.
 
   - month: "February"
     day: "15"
     day-of-week: "Monday"
-    special: "Presidents' Day: no classes. Monday schedule on Tuesday."
-    topic:
+    special: "Presidents' Day: no classes. Monday schedule meets on Tuesday, Feb 16."
+    topic: "Priors and Posteriors [[slides](https://docs.google.com/presentation/d/1Q3Gepq-S2tbFYtxdAqrRqZCykvtDv8_VnFZ62MyQn_0/edit?usp=share_link)] (meets Tuesday, Feb 16)"
     due:
     released:
-    pre-class:
+    pre-class: "Read corresponding chapter; prepare questions to ask in class."
 
   - month: "February"
     day: "17"
     day-of-week: "Wednesday"
-    topic:
+    topic: "Lab"
     due:
     released:
     pre-class:
@@ -91,15 +93,15 @@ events:
   - month: "February"
     day: "18"
     day-of-week: "Thursday"
-    topic:
-    due:
-    released:
-    pre-class:
+    topic: "Posterior Predictives [[slides](https://docs.google.com/presentation/d/1NTByyWkycaBWhUbkSrjFBueWvv3gKJafuAXbbmDr3g4/edit?usp=share_link)]"
+    due: "HW4 by 9pm on Gradescope"
+    released: "HW5"
+    pre-class: "Read corresponding chapter; prepare questions to ask in class."
 
   - month: "February"
     day: "22"
     day-of-week: "Monday"
-    topic:
+    topic: "Lab"
     due:
     released:
     pre-class:
@@ -107,7 +109,7 @@ events:
   - month: "February"
     day: "24"
     day-of-week: "Wednesday"
-    topic:
+    topic: "Lab"
     due:
     released:
     pre-class:
@@ -115,10 +117,12 @@ events:
   - month: "February"
     day: "25"
     day-of-week: "Thursday"
-    topic:
-    due:
-    released:
-    pre-class:
+    topic: "The Ethics of Uncertainty and Interpretability in Human-AI Systems [[slides](https://docs.google.com/presentation/d/1JVEn6o7QxuD2RZsXzSzTmDPV2sIYkAZc6qiPsYtSNWg/edit?usp=share_link)]"
+    due: "HW5 by 9pm on Gradescope"
+    released: "HW6"
+    pre-class: |
+      * Complete **all readings** listed in the corresponding chapter.
+      * Answer the corresponding questions to prepare for class discussions.
 
   - month: "March"
     day: "01"
@@ -140,8 +144,8 @@ events:
     day: "04"
     day-of-week: "Thursday"
     topic:
-    due:
-    released:
+    due: "HW6 by 9pm on Gradescope"
+    released: "HW7"
     pre-class:
 
   - month: "March"
@@ -164,8 +168,8 @@ events:
     day: "11"
     day-of-week: "Thursday"
     topic:
-    due:
-    released:
+    due: "HW7 by 9pm on Gradescope"
+    released: "HW8"
     pre-class:
 
   - month: "March"
@@ -188,8 +192,8 @@ events:
     day: "18"
     day-of-week: "Thursday"
     topic:
-    due:
-    released:
+    due: "HW8 by 9pm on Gradescope"
+    released: "HW9"
     pre-class:
 
   - month: "March"
@@ -239,8 +243,8 @@ events:
     day: "01"
     day-of-week: "Thursday"
     topic:
-    due:
-    released:
+    due: "HW9 by 9pm on Gradescope"
+    released: "HW10"
     pre-class:
 
   - month: "April"
@@ -263,8 +267,8 @@ events:
     day: "08"
     day-of-week: "Thursday"
     topic:
-    due:
-    released:
+    due: "HW10 by 9pm on Gradescope"
+    released: "HW11"
     pre-class:
 
   - month: "April"
@@ -288,8 +292,8 @@ events:
     day: "15"
     day-of-week: "Thursday"
     topic:
-    due:
-    released:
+    due: "HW11 by 9pm on Gradescope"
+    released: "HW12"
     pre-class:
 
   - month: "April"
@@ -313,8 +317,8 @@ events:
     day: "22"
     day-of-week: "Thursday"
     topic:
-    due:
-    released:
+    due: "HW12 by 9pm on Gradescope"
+    released: "HW13"
     pre-class:
 
   - month: "April"
@@ -337,7 +341,7 @@ events:
     day: "29"
     day-of-week: "Thursday"
     topic:
-    due:
+    due: "HW13 by 9pm on Gradescope"
     released:
     pre-class:
 
