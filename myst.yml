@@ -42,6 +42,8 @@ project:
     - title: Assignments
       children: []
     - file: hw-instructions.md
+    - title: Homework 1
+      url: https://deepnote.com/workspace/CS-345-310c9b73-880a-47f6-bf25-ce4447f74107/project/Homework-1-Review-in-Action-b4491a78-be31-4551-9b44-f32b65a8a2dc/notebook/HW-0afa39dcd1174347934a53f9e8c008f6?utm_source=share-modal&utm_medium=product-shared-content&utm_campaign=notebook&utm_content=b4491a78-be31-4551-9b44-f32b65a8a2dc
     - title: Homework 2
       url: https://deepnote.com/workspace/CS-345-310c9b73-880a-47f6-bf25-ce4447f74107/project/Homework-2-Gaussian-Mixture-Models-Clustering-15660bc1-a0bf-4a84-8fcc-85c6533459a5/notebook/HW-89d86d7bff274385a6b7a1e061918863?utm_source=share-modal&utm_medium=product-shared-content&utm_campaign=notebook&utm_content=15660bc1-a0bf-4a84-8fcc-85c6533459a5
     - title: Homework 3
