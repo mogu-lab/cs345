@@ -126,8 +126,8 @@ We may adapt the course schedule to accommodate your learning!
     <tr class="col_headers light_row">
       <td class="normalday new_month"><span class="date_label date_label_day">01</span><span class="date_label date_label_month">March</span>
         <ul class="day_agenda">
-          <li><span class="tag topic_tag">Topic:</span><span>Learning and Inference from Scratch</span></li>
-          <li><span class="tag preclass_tag">Pre-Class:</span><span>Read corresponding chapter; prepare questions to ask in class.</span></li>
+          <li><span class="tag topic_tag">Topic:</span><span>What is Approximate Inference? + Learning and Inference from Scratch</span></li>
+          <li><span class="tag preclass_tag">Pre-Class:</span><span>Read corresponding chapters; prepare questions to ask in class.</span></li>
         </ul>
       </td>
       <td class="normalday"><span class="date_label date_label_day">03</span><span class="date_label date_label_month">March</span>
