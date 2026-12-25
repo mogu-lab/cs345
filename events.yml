@@ -245,7 +245,9 @@ events:
     topic: "The Ethics of Approximate Inference"
     due: "HW9 by 9pm on Gradescope"
     released:
-    pre-class:
+    pre-class: |
+      * Complete **all readings** listed in the corresponding chapter.
+      * Answer the corresponding questions to prepare for class discussions.
 
   - month: "April"
     day: "05"
