@@ -127,10 +127,10 @@ events:
   - month: "March"
     day: "01"
     day-of-week: "Monday"
-    topic: "Learning and Inference from Scratch"
+    topic: "What is Approximate Inference? + Learning and Inference from Scratch"
     due:
     released:
-    pre-class: "Read corresponding chapter; prepare questions to ask in class."
+    pre-class: "Read corresponding chapters; prepare questions to ask in class."
 
   - month: "March"
     day: "03"
