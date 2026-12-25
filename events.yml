@@ -226,7 +226,7 @@ events:
   - month: "March"
     day: "29"
     day-of-week: "Monday"
-    topic: "Markov Chain Monte Carlo (MCMC)"
+    topic: "Sampling-based Inference for Bayesian Models"
     due:
     released:
     pre-class: "Read corresponding chapter; prepare questions to ask in class."
