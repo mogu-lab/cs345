@@ -127,10 +127,10 @@ events:
   - month: "March"
     day: "01"
     day-of-week: "Monday"
-    topic: "Opening the Black Box of Inference"
+    topic: "Learning and Inference from Scratch"
     due:
     released:
-    pre-class:
+    pre-class: "Read corresponding chapter; prepare questions to ask in class."
 
   - month: "March"
     day: "03"
@@ -146,7 +146,7 @@ events:
     topic: "Variational Inference for Latent Variable Models (VAEs)"
     due: "HW6 by 9pm on Gradescope"
     released: "HW7"
-    pre-class:
+    pre-class: "Read corresponding chapter; prepare questions to ask in class."
 
   - month: "March"
     day: "08"
@@ -170,7 +170,7 @@ events:
     topic: "Variational Inference for Bayesian Models"
     due: "HW7 by 9pm on Gradescope"
     released: "HW8"
-    pre-class:
+    pre-class: "Read corresponding chapter; prepare questions to ask in class."
 
   - month: "March"
     day: "15"
@@ -229,7 +229,7 @@ events:
     topic: "Markov Chain Monte Carlo (MCMC)"
     due:
     released:
-    pre-class:
+    pre-class: "Read corresponding chapter; prepare questions to ask in class."
 
   - month: "March"
     day: "31"
