@@ -208,7 +208,7 @@ We may adapt the course schedule to accommodate your learning!
       </td>
       <td class="normalday new_month"><span class="date_label date_label_day">01</span><span class="date_label date_label_month">April</span>
         <ul class="day_agenda">
-          <li><span class="tag topic_tag">Topic:</span><span>Final Projects Information Session</span></li>
+          <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
           <li><span class="tag due_tag">Due:</span><span>HW7 by 9pm on Gradescope</span></li>
           <li><span class="tag released_tag">Released:</span><span>HW8</span></li>
         </ul>
@@ -260,11 +260,7 @@ We may adapt the course schedule to accommodate your learning!
       </td>
       <td class="normalday"><span class="date_label date_label_day">21</span><span class="date_label date_label_month">April</span>
         <ul class="day_agenda">
-          <li><span class="tag topic_tag">Topic:</span><span>The Ethics of Approximate Inference</span></li>
-          <li><span class="tag preclass_tag">Pre-Class:</span><span><ul>
-<li>Complete <strong>all readings</strong> listed in the corresponding chapter.</li>
-<li>Answer the corresponding questions to prepare for class discussions.</li>
-</ul></span></li>
+          <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
         </ul>
       </td>
       <td class="normalday"><span class="date_label date_label_day">22</span><span class="date_label date_label_month">April</span>
@@ -277,29 +273,33 @@ We may adapt the course schedule to accommodate your learning!
     <tr class="col_headers light_row">
       <td class="normalday"><span class="date_label date_label_day">26</span><span class="date_label date_label_month">April</span>
         <ul class="day_agenda">
-          <li><span class="tag topic_tag">Topic:</span><span>TBD</span></li>
+          <li><span class="tag topic_tag">Topic:</span><span>The Ethics of Approximate Inference</span></li>
+          <li><span class="tag preclass_tag">Pre-Class:</span><span><ul>
+<li>Complete <strong>all readings</strong> listed in the corresponding chapter.</li>
+<li>Answer the corresponding questions to prepare for class discussions.</li>
+</ul></span></li>
         </ul>
       </td>
       <td class="normalday"><span class="date_label date_label_day">28</span><span class="date_label date_label_month">April</span>
         <ul class="day_agenda">
-          <li><span class="tag topic_tag">Topic:</span><span>TBD</span></li>
+          <li><span class="tag topic_tag">Topic:</span><span>The Ethics of Approximate Inference</span></li>
         </ul>
       </td>
       <td class="normalday"><span class="date_label date_label_day">29</span><span class="date_label date_label_month">April</span>
         <ul class="day_agenda">
-          <li><span class="tag topic_tag">Topic:</span><span>TBD</span></li>
+          <li><span class="tag topic_tag">Topic:</span><span>Final Reflection</span></li>
         </ul>
       </td>
     </tr>
     <tr class="col_headers light_row">
-      <td class="normalday new_month"><span class="date_label date_label_day">03</span><span class="date_label date_label_month">May</span>
+      <td class="holiday new_month"><span class="date_label date_label_day">03</span><span class="date_label date_label_month">May</span>
         <ul class="day_agenda">
-          <li><span class="tag topic_tag">Topic:</span><span>TBD</span></li>
+          <li><span class="day_note">No class.</span></li>
         </ul>
       </td>
-      <td class="normalday"><span class="date_label date_label_day">05</span><span class="date_label date_label_month">May</span>
+      <td class="holiday"><span class="date_label date_label_day">05</span><span class="date_label date_label_month">May</span>
         <ul class="day_agenda">
-          <li><span class="tag topic_tag">Topic:</span><span>TBD</span></li>
+          <li><span class="day_note">No class.</span></li>
         </ul>
       </td>
       <td class="holiday readingperiod"><span class="date_label date_label_day">06</span><span class="date_label date_label_month">May</span>
