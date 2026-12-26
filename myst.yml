@@ -52,6 +52,8 @@ project:
       url: https://deepnote.com/workspace/CS-345-310c9b73-880a-47f6-bf25-ce4447f74107/project/Homework-4-Priors-and-Posteriors-ccb0ef5e-a1d1-4ca6-98fd-290500907729/notebook/HW-402ec36b966240939fcdf187b6ac5165?utm_source=share-modal&utm_medium=product-shared-content&utm_campaign=notebook&utm_content=ccb0ef5e-a1d1-4ca6-98fd-290500907729
     - title: Homework 5
       url: https://deepnote.com/workspace/CS-345-310c9b73-880a-47f6-bf25-ce4447f74107/project/Homework-5-Posterior-Predictives-3eea7ffa-b4f0-46de-b252-15fcebfec2f1/notebook/Part-A-71da9ee340be4006858a26b1075e6ee5?utm_source=share-modal&utm_medium=product-shared-content&utm_campaign=notebook&utm_content=3eea7ffa-b4f0-46de-b252-15fcebfec2f1
+    - title: Homework 6
+      url: https://deepnote.com/workspace/CS-345-310c9b73-880a-47f6-bf25-ce4447f74107/project/Homework-6-Learning-and-Inference-from-Scratch-1fb60b16-a4db-44f1-a37a-5b401b6f07b4/notebook/hw6-student-f322c1fb22d044149930b09a935a60bb?utm_source=share-modal&utm_medium=product-shared-content&utm_campaign=notebook&utm_content=1fb60b16-a4db-44f1-a37a-5b401b6f07b4
 
 site:
   template: book-theme
