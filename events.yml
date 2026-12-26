@@ -144,17 +144,17 @@ events:
     day: "04"
     day-of-week: "Thursday"
     topic: "Lab"
-    due: "HW6 by 9pm on Gradescope"
-    released: "HW7"
+    due:
+    released:
     pre-class:
 
   - month: "March"
     day: "08"
     day-of-week: "Monday"
-    topic: "Variational Inference for Latent Variable Models (VAEs)"
+    topic: "Lab"
     due:
     released:
-    pre-class: "Read corresponding chapter; prepare questions to ask in class."
+    pre-class:
 
   - month: "March"
     day: "10"
@@ -168,14 +168,14 @@ events:
     day: "11"
     day-of-week: "Thursday"
     topic: "Lab"
-    due: "HW7 by 9pm on Gradescope"
-    released: "HW8"
+    due: "HW6 by 9pm on Gradescope"
+    released: "HW7"
     pre-class:
 
   - month: "March"
     day: "15"
     day-of-week: "Monday"
-    topic: "Variational Inference for Bayesian Models"
+    topic: "Variational Inference for Latent Variable Models (VAEs)"
     due:
     released:
     pre-class: "Read corresponding chapter; prepare questions to ask in class."
@@ -192,8 +192,8 @@ events:
     day: "18"
     day-of-week: "Thursday"
     topic: "Lab"
-    due: "HW8 by 9pm on Gradescope"
-    released: "HW9"
+    due:
+    released:
     pre-class:
 
   - month: "March"
@@ -226,10 +226,10 @@ events:
   - month: "March"
     day: "29"
     day-of-week: "Monday"
-    topic: "Sampling-based Inference for Bayesian Models"
+    topic: "Lab"
     due:
     released:
-    pre-class: "Read corresponding chapter; prepare questions to ask in class."
+    pre-class:
 
   - month: "March"
     day: "31"
@@ -242,25 +242,23 @@ events:
   - month: "April"
     day: "01"
     day-of-week: "Thursday"
-    topic: "The Ethics of Approximate Inference"
-    due: "HW9 by 9pm on Gradescope"
-    released:
-    pre-class: |
-      * Complete **all readings** listed in the corresponding chapter.
-      * Answer the corresponding questions to prepare for class discussions.
+    topic: "Final Projects Information Session"
+    due: "HW7 by 9pm on Gradescope"
+    released: "HW8"
+    pre-class:
 
   - month: "April"
     day: "05"
     day-of-week: "Monday"
-    topic: "Final Projects Information Session"
+    topic: "Variational Inference for Bayesian Models"
     due:
     released:
-    pre-class:
+    pre-class: "Read corresponding chapter; prepare questions to ask in class."
 
   - month: "April"
     day: "07"
     day-of-week: "Wednesday"
-    topic: "TBD"
+    topic: "Lab"
     due:
     released:
     pre-class:
@@ -268,18 +266,18 @@ events:
   - month: "April"
     day: "08"
     day-of-week: "Thursday"
-    topic: "TBD"
-    due:
-    released:
+    topic: "Lab"
+    due: "HW8 by 9pm on Gradescope"
+    released: "HW9"
     pre-class:
 
   - month: "April"
     day: "12"
     day-of-week: "Monday"
-    topic: "TBD"
+    topic: "Sampling-based Inference for Bayesian Models"
     due:
     released:
-    pre-class:
+    pre-class: "Read corresponding chapter; prepare questions to ask in class."
 
   - month: "April"
     day: "14"
@@ -293,7 +291,7 @@ events:
   - month: "April"
     day: "15"
     day-of-week: "Thursday"
-    topic: "TBD"
+    topic: "Lab"
     due:
     released:
     pre-class:
@@ -310,16 +308,18 @@ events:
   - month: "April"
     day: "21"
     day-of-week: "Wednesday"
-    topic: "TBD"
+    topic: "The Ethics of Approximate Inference"
     due:
     released:
-    pre-class:
+    pre-class: |
+      * Complete **all readings** listed in the corresponding chapter.
+      * Answer the corresponding questions to prepare for class discussions.
 
   - month: "April"
     day: "22"
     day-of-week: "Thursday"
     topic: "TBD"
-    due:
+    due: "HW9 by 9pm on Gradescope"
     released:
     pre-class:
 
