@@ -138,16 +138,13 @@ We may adapt the course schedule to accommodate your learning!
       <td class="normalday"><span class="date_label date_label_day">04</span><span class="date_label date_label_month">March</span>
         <ul class="day_agenda">
           <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
-          <li><span class="tag due_tag">Due:</span><span>HW6 by 9pm on Gradescope</span></li>
-          <li><span class="tag released_tag">Released:</span><span>HW7</span></li>
         </ul>
       </td>
     </tr>
     <tr class="col_headers light_row">
       <td class="normalday"><span class="date_label date_label_day">08</span><span class="date_label date_label_month">March</span>
         <ul class="day_agenda">
-          <li><span class="tag topic_tag">Topic:</span><span>Variational Inference for Latent Variable Models (VAEs)</span></li>
-          <li><span class="tag preclass_tag">Pre-Class:</span><span>Read corresponding chapter; prepare questions to ask in class.</span></li>
+          <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
         </ul>
       </td>
       <td class="normalday"><span class="date_label date_label_day">10</span><span class="date_label date_label_month">March</span>
@@ -158,15 +155,15 @@ We may adapt the course schedule to accommodate your learning!
       <td class="normalday"><span class="date_label date_label_day">11</span><span class="date_label date_label_month">March</span>
         <ul class="day_agenda">
           <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
-          <li><span class="tag due_tag">Due:</span><span>HW7 by 9pm on Gradescope</span></li>
-          <li><span class="tag released_tag">Released:</span><span>HW8</span></li>
+          <li><span class="tag due_tag">Due:</span><span>HW6 by 9pm on Gradescope</span></li>
+          <li><span class="tag released_tag">Released:</span><span>HW7</span></li>
         </ul>
       </td>
     </tr>
     <tr class="col_headers light_row">
       <td class="normalday"><span class="date_label date_label_day">15</span><span class="date_label date_label_month">March</span>
         <ul class="day_agenda">
-          <li><span class="tag topic_tag">Topic:</span><span>Variational Inference for Bayesian Models</span></li>
+          <li><span class="tag topic_tag">Topic:</span><span>Variational Inference for Latent Variable Models (VAEs)</span></li>
           <li><span class="tag preclass_tag">Pre-Class:</span><span>Read corresponding chapter; prepare questions to ask in class.</span></li>
         </ul>
       </td>
@@ -178,8 +175,6 @@ We may adapt the course schedule to accommodate your learning!
       <td class="normalday"><span class="date_label date_label_day">18</span><span class="date_label date_label_month">March</span>
         <ul class="day_agenda">
           <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
-          <li><span class="tag due_tag">Due:</span><span>HW8 by 9pm on Gradescope</span></li>
-          <li><span class="tag released_tag">Released:</span><span>HW9</span></li>
         </ul>
       </td>
     </tr>
@@ -203,8 +198,7 @@ We may adapt the course schedule to accommodate your learning!
     <tr class="col_headers light_row">
       <td class="normalday"><span class="date_label date_label_day">29</span><span class="date_label date_label_month">March</span>
         <ul class="day_agenda">
-          <li><span class="tag topic_tag">Topic:</span><span>Sampling-based Inference for Bayesian Models</span></li>
-          <li><span class="tag preclass_tag">Pre-Class:</span><span>Read corresponding chapter; prepare questions to ask in class.</span></li>
+          <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
         </ul>
       </td>
       <td class="normalday"><span class="date_label date_label_day">31</span><span class="date_label date_label_month">March</span>
@@ -214,36 +208,37 @@ We may adapt the course schedule to accommodate your learning!
       </td>
       <td class="normalday new_month"><span class="date_label date_label_day">01</span><span class="date_label date_label_month">April</span>
         <ul class="day_agenda">
-          <li><span class="tag topic_tag">Topic:</span><span>The Ethics of Approximate Inference</span></li>
-          <li><span class="tag preclass_tag">Pre-Class:</span><span><ul>
-<li>Complete <strong>all readings</strong> listed in the corresponding chapter.</li>
-<li>Answer the corresponding questions to prepare for class discussions.</li>
-</ul></span></li>
-          <li><span class="tag due_tag">Due:</span><span>HW9 by 9pm on Gradescope</span></li>
+          <li><span class="tag topic_tag">Topic:</span><span>Final Projects Information Session</span></li>
+          <li><span class="tag due_tag">Due:</span><span>HW7 by 9pm on Gradescope</span></li>
+          <li><span class="tag released_tag">Released:</span><span>HW8</span></li>
         </ul>
       </td>
     </tr>
     <tr class="col_headers light_row">
       <td class="normalday"><span class="date_label date_label_day">05</span><span class="date_label date_label_month">April</span>
         <ul class="day_agenda">
-          <li><span class="tag topic_tag">Topic:</span><span>Final Projects Information Session</span></li>
+          <li><span class="tag topic_tag">Topic:</span><span>Variational Inference for Bayesian Models</span></li>
+          <li><span class="tag preclass_tag">Pre-Class:</span><span>Read corresponding chapter; prepare questions to ask in class.</span></li>
         </ul>
       </td>
       <td class="normalday"><span class="date_label date_label_day">07</span><span class="date_label date_label_month">April</span>
         <ul class="day_agenda">
-          <li><span class="tag topic_tag">Topic:</span><span>TBD</span></li>
+          <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
         </ul>
       </td>
       <td class="normalday"><span class="date_label date_label_day">08</span><span class="date_label date_label_month">April</span>
         <ul class="day_agenda">
-          <li><span class="tag topic_tag">Topic:</span><span>TBD</span></li>
+          <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
+          <li><span class="tag due_tag">Due:</span><span>HW8 by 9pm on Gradescope</span></li>
+          <li><span class="tag released_tag">Released:</span><span>HW9</span></li>
         </ul>
       </td>
     </tr>
     <tr class="col_headers light_row">
       <td class="normalday"><span class="date_label date_label_day">12</span><span class="date_label date_label_month">April</span>
         <ul class="day_agenda">
-          <li><span class="tag topic_tag">Topic:</span><span>TBD</span></li>
+          <li><span class="tag topic_tag">Topic:</span><span>Sampling-based Inference for Bayesian Models</span></li>
+          <li><span class="tag preclass_tag">Pre-Class:</span><span>Read corresponding chapter; prepare questions to ask in class.</span></li>
         </ul>
       </td>
       <td class="holiday"><span class="date_label date_label_day">14</span><span class="date_label date_label_month">April</span>
@@ -253,7 +248,7 @@ We may adapt the course schedule to accommodate your learning!
       </td>
       <td class="normalday"><span class="date_label date_label_day">15</span><span class="date_label date_label_month">April</span>
         <ul class="day_agenda">
-          <li><span class="tag topic_tag">Topic:</span><span>TBD</span></li>
+          <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
         </ul>
       </td>
     </tr>
@@ -265,12 +260,17 @@ We may adapt the course schedule to accommodate your learning!
       </td>
       <td class="normalday"><span class="date_label date_label_day">21</span><span class="date_label date_label_month">April</span>
         <ul class="day_agenda">
-          <li><span class="tag topic_tag">Topic:</span><span>TBD</span></li>
+          <li><span class="tag topic_tag">Topic:</span><span>The Ethics of Approximate Inference</span></li>
+          <li><span class="tag preclass_tag">Pre-Class:</span><span><ul>
+<li>Complete <strong>all readings</strong> listed in the corresponding chapter.</li>
+<li>Answer the corresponding questions to prepare for class discussions.</li>
+</ul></span></li>
         </ul>
       </td>
       <td class="normalday"><span class="date_label date_label_day">22</span><span class="date_label date_label_month">April</span>
         <ul class="day_agenda">
           <li><span class="tag topic_tag">Topic:</span><span>TBD</span></li>
+          <li><span class="tag due_tag">Due:</span><span>HW9 by 9pm on Gradescope</span></li>
         </ul>
       </td>
     </tr>
