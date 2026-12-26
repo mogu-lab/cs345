@@ -143,18 +143,18 @@ events:
   - month: "March"
     day: "04"
     day-of-week: "Thursday"
-    topic: "Variational Inference for Latent Variable Models (VAEs)"
+    topic: "Lab"
     due: "HW6 by 9pm on Gradescope"
     released: "HW7"
-    pre-class: "Read corresponding chapter; prepare questions to ask in class."
+    pre-class:
 
   - month: "March"
     day: "08"
     day-of-week: "Monday"
-    topic: "Lab"
+    topic: "Variational Inference for Latent Variable Models (VAEs)"
     due:
     released:
-    pre-class:
+    pre-class: "Read corresponding chapter; prepare questions to ask in class."
 
   - month: "March"
     day: "10"
@@ -167,18 +167,18 @@ events:
   - month: "March"
     day: "11"
     day-of-week: "Thursday"
-    topic: "Variational Inference for Bayesian Models"
+    topic: "Lab"
     due: "HW7 by 9pm on Gradescope"
     released: "HW8"
-    pre-class: "Read corresponding chapter; prepare questions to ask in class."
+    pre-class:
 
   - month: "March"
     day: "15"
     day-of-week: "Monday"
-    topic: "Lab"
+    topic: "Variational Inference for Bayesian Models"
     due:
     released:
-    pre-class:
+    pre-class: "Read corresponding chapter; prepare questions to ask in class."
 
   - month: "March"
     day: "17"
@@ -191,7 +191,7 @@ events:
   - month: "March"
     day: "18"
     day-of-week: "Thursday"
-    topic: "Final Projects Information Session"
+    topic: "Lab"
     due: "HW8 by 9pm on Gradescope"
     released: "HW9"
     pre-class:
@@ -252,7 +252,7 @@ events:
   - month: "April"
     day: "05"
     day-of-week: "Monday"
-    topic: "TBD"
+    topic: "Final Projects Information Session"
     due:
     released:
     pre-class:
