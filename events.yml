@@ -308,7 +308,8 @@ events:
   - month: "April"
     day: "21"
     day-of-week: "Wednesday"
-    topic: "Lab"
+    special: "No class."
+    topic:
     due:
     released:
     pre-class:
@@ -316,7 +317,8 @@ events:
   - month: "April"
     day: "22"
     day-of-week: "Thursday"
-    topic: "TBD"
+    special: "No class."
+    topic:
     due: "HW9 by 9pm on Gradescope"
     released:
     pre-class:
