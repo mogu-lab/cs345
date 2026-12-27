@@ -167,18 +167,18 @@ events:
   - month: "March"
     day: "11"
     day-of-week: "Thursday"
-    topic: "Lab"
+    topic: "Variational Inference for Latent Variable Models"
     due: "HW6 by 9pm on Gradescope"
     released: "HW7"
-    pre-class:
+    pre-class: "Read corresponding chapter; prepare questions to ask in class."
 
   - month: "March"
     day: "15"
     day-of-week: "Monday"
-    topic: "Variational Inference for Latent Variable Models (VAEs)"
+    topic: "Lab"
     due:
     released:
-    pre-class: "Read corresponding chapter; prepare questions to ask in class."
+    pre-class:
 
   - month: "March"
     day: "17"
@@ -192,7 +192,7 @@ events:
     day: "18"
     day-of-week: "Thursday"
     topic: "Lab"
-    due:
+    due: "HW7 by 9pm on Gradescope"
     released:
     pre-class:
 
@@ -226,10 +226,10 @@ events:
   - month: "March"
     day: "29"
     day-of-week: "Monday"
-    topic: "Lab"
+    topic: "Variational Inference for Bayesian Models"
     due:
-    released:
-    pre-class:
+    released: "HW8"
+    pre-class: "Read corresponding chapter; prepare questions to ask in class."
 
   - month: "March"
     day: "31"
@@ -243,14 +243,14 @@ events:
     day: "01"
     day-of-week: "Thursday"
     topic: "Lab"
-    due: "HW7 by 9pm on Gradescope"
-    released: "HW8"
+    due: "HW8 by 9pm on Gradescope"
+    released: "HW9"
     pre-class:
 
   - month: "April"
     day: "05"
     day-of-week: "Monday"
-    topic: "Variational Inference for Bayesian Models"
+    topic: "Sampling-based Inference for Bayesian Models"
     due:
     released:
     pre-class: "Read corresponding chapter; prepare questions to ask in class."
@@ -267,17 +267,17 @@ events:
     day: "08"
     day-of-week: "Thursday"
     topic: "Lab"
-    due: "HW8 by 9pm on Gradescope"
-    released: "HW9"
+    due:
+    released:
     pre-class:
 
   - month: "April"
     day: "12"
     day-of-week: "Monday"
-    topic: "Sampling-based Inference for Bayesian Models"
+    topic: "Lab"
     due:
     released:
-    pre-class: "Read corresponding chapter; prepare questions to ask in class."
+    pre-class:
 
   - month: "April"
     day: "14"
@@ -292,7 +292,7 @@ events:
     day: "15"
     day-of-week: "Thursday"
     topic: "Lab"
-    due:
+    due: "HW9 by 9pm on Gradescope"
     released:
     pre-class:
 
@@ -317,7 +317,7 @@ events:
     day: "22"
     day-of-week: "Thursday"
     topic: "Class canceled"
-    due: "HW9 by 9pm on Gradescope"
+    due:
     released:
     pre-class:
 
