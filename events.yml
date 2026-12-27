@@ -274,7 +274,7 @@ events:
   - month: "April"
     day: "12"
     day-of-week: "Monday"
-    topic: "Lab"
+    topic: "Special Topics"
     due:
     released:
     pre-class:
@@ -291,7 +291,7 @@ events:
   - month: "April"
     day: "15"
     day-of-week: "Thursday"
-    topic: "Lab"
+    topic: "Special Topics"
     due:
     released:
     pre-class:
