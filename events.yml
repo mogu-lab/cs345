@@ -93,18 +93,18 @@ events:
   - month: "February"
     day: "18"
     day-of-week: "Thursday"
-    topic: "Posterior Predictives [[slides](https://docs.google.com/presentation/d/1NTByyWkycaBWhUbkSrjFBueWvv3gKJafuAXbbmDr3g4/edit?usp=share_link)]"
+    topic: "Lab"
     due: "HW4 by 9pm on Gradescope"
     released: "HW5"
-    pre-class: "Read corresponding chapter; prepare questions to ask in class."
+    pre-class:
 
   - month: "February"
     day: "22"
     day-of-week: "Monday"
-    topic: "Lab"
+    topic: "Posterior Predictives [[slides](https://docs.google.com/presentation/d/1NTByyWkycaBWhUbkSrjFBueWvv3gKJafuAXbbmDr3g4/edit?usp=share_link)]"
     due:
     released:
-    pre-class:
+    pre-class: "Read corresponding chapter; prepare questions to ask in class."
 
   - month: "February"
     day: "24"
@@ -308,8 +308,7 @@ events:
   - month: "April"
     day: "21"
     day-of-week: "Wednesday"
-    special: "Class canceled."
-    topic:
+    topic: "Class canceled"
     due:
     released:
     pre-class:
@@ -317,8 +316,7 @@ events:
   - month: "April"
     day: "22"
     day-of-week: "Thursday"
-    special: "Class canceled."
-    topic:
+    topic: "Class canceled"
     due: "HW9 by 9pm on Gradescope"
     released:
     pre-class:
@@ -352,8 +350,7 @@ events:
   - month: "May"
     day: "03"
     day-of-week: "Monday"
-    special: "Class canceled."
-    topic:
+    topic: "Class canceled"
     due:
     released:
     pre-class:
@@ -361,8 +358,7 @@ events:
   - month: "May"
     day: "05"
     day-of-week: "Wednesday"
-    special: "Class canceled."
-    topic:
+    topic: "Class canceled"
     due:
     released:
     pre-class:
