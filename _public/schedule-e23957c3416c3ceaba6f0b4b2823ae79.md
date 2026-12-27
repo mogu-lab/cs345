@@ -239,7 +239,7 @@ We may adapt the course schedule to accommodate your learning!
     <tr class="col_headers light_row">
       <td class="normalday"><span class="date_label date_label_day">12</span><span class="date_label date_label_month">April</span>
         <ul class="day_agenda">
-          <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
+          <li><span class="tag topic_tag">Topic:</span><span>Special Topics</span></li>
         </ul>
       </td>
       <td class="holiday"><span class="date_label date_label_day">14</span><span class="date_label date_label_month">April</span>
@@ -249,7 +249,7 @@ We may adapt the course schedule to accommodate your learning!
       </td>
       <td class="normalday"><span class="date_label date_label_day">15</span><span class="date_label date_label_month">April</span>
         <ul class="day_agenda">
-          <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
+          <li><span class="tag topic_tag">Topic:</span><span>Special Topics</span></li>
         </ul>
       </td>
     </tr>
