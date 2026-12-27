@@ -308,7 +308,7 @@ events:
   - month: "April"
     day: "21"
     day-of-week: "Wednesday"
-    special: "No class."
+    special: "Class canceled."
     topic:
     due:
     released:
@@ -317,7 +317,7 @@ events:
   - month: "April"
     day: "22"
     day-of-week: "Thursday"
-    special: "No class."
+    special: "Class canceled."
     topic:
     due: "HW9 by 9pm on Gradescope"
     released:
@@ -352,7 +352,7 @@ events:
   - month: "May"
     day: "03"
     day-of-week: "Monday"
-    special: "No class."
+    special: "Class canceled."
     topic:
     due:
     released:
@@ -361,7 +361,7 @@ events:
   - month: "May"
     day: "05"
     day-of-week: "Wednesday"
-    special: "No class."
+    special: "Class canceled."
     topic:
     due:
     released:
