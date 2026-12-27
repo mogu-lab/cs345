@@ -267,7 +267,7 @@ events:
     day: "08"
     day-of-week: "Thursday"
     topic: "Lab"
-    due:
+    due: "HW9 by 9pm on Gradescope"
     released:
     pre-class:
 
@@ -292,7 +292,7 @@ events:
     day: "15"
     day-of-week: "Thursday"
     topic: "Lab"
-    due: "HW9 by 9pm on Gradescope"
+    due:
     released:
     pre-class:
 
