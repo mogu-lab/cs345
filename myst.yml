@@ -60,6 +60,8 @@ project:
       url: https://deepnote.com/workspace/CS-345-310c9b73-880a-47f6-bf25-ce4447f74107/project/Homework-8-VI-for-Bayesian-Models-331152d1-cb9c-449c-b467-b40d0f53638f?utm_source=share-modal&utm_medium=product-shared-content&utm_campaign=notebook&utm_content=331152d1-cb9c-449c-b467-b40d0f53638f
     - title: Homework 9
       url: https://deepnote.com/workspace/CS-345-310c9b73-880a-47f6-bf25-ce4447f74107/project/Homework-9-Sampling-based-Inference-for-Bayesian-Models-f6b9b812-b5d7-4251-8695-12a1f9f4780c/notebook/HW-b7d1bee8a8324b0fb574d4667a3c491d?utm_source=share-modal&utm_medium=product-shared-content&utm_campaign=notebook&utm_content=f6b9b812-b5d7-4251-8695-12a1f9f4780c
+    - title: Homework 10
+      url: https://docs.google.com/document/d/1vkqEiFgxxX5GZ2z3dS1zCFc7OYbRQXsP5IpNZ2mwHWk/edit?usp=sharing
 
 site:
   template: book-theme
