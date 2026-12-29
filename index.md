@@ -15,27 +15,26 @@ This course will not be offered in the 2027-2028 academic year.
 Looking to learn more about the design of this course? Check out our [recent paper](https://arxiv.org/abs/2510.25049) about it!
 ```
 
-
 **Instructor:** [Yaniv Yacoby](https://yanivyacoby.github.io/) (he/they)
 
 **Semester:** Spring 2027
 
 **Course Number:** CS 345 @ <img alt="Wellesley College" class="only-light" style="display: inline;" height=15 src="img/wc-name-logo-blue.png" /><img alt="Wellesley College" class="only-dark" style="display: inline;" height=15 src="img/wc-name-logo-white.png" />
 
-**Description:** How can Machine Learning (ML) uncover patterns that nobody labeled, generate new data, and tell us when it *doesn't* know the answer? In CS 245, we introduced the probabilistic paradigm of predictive ML. In this course, we extend this paradigm in two directions: to generative latent variable models, which explain data using variables we never observe, and to Bayesian models, which quantify uncertainty in order to support decision-making. We will purposefully focus on very expressive models, built using deep learning. Fitting these models requires computations that are intractable, which is what necessitates all of the inference algorithms we introduce. Students will derive these algorithms, implement them from scratch, and use them to build models for specific tasks, most taken from healthcare contexts, using probabilistic programming languages. While expanding our methodological toolkit, we will simultaneously introduce critical perspectives to examine the ethics of generative models, of uncertainty and interpretability in human-AI systems, and of the history of the algorithms themselves. This course prepares students for research in ML. Topics include: latent variable models (mixture models, factor analysis, and variational autoencoders), Bayesian regression and neural networks, variational inference, and Markov chain Monte Carlo.
+**Description:** How can we develop Machine Learning (ML) methods that discover hidden structure in unlabeled data—and know when to say "I don’t know"? In this course, we extend the probabilistic paradigm of ML by marrying it with expressive modeling techniques from deep learning. We focus on two central frameworks: deep generative models (as latent variable models) capable of uncovering hidden patterns and generating realistic, high-dimensional data such as images, and Bayesian models (including Bayesian deep learning) that quantify uncertainty over their predictions. Because combining deep learning with probabilistic modeling often leads to intractable model-fitting algorithms, we introduce a class of algorithms called "approximate inference" that powers much of modern ML. Students will derive these algorithms, implement them from scratch, and apply them to real-world like tasks, mostly drawn from healthcare contexts. While expanding our methodological toolkit, we will simultaneously introduce critical perspectives on the ethics of generative models, the role of uncertainty and interpretability in human-AI systems, and the history of the algorithms themselves. This course prepares students for advanced study and research in ML. Topics include: latent variable models (mixture models, factor analysis, and variational autoencoders), Bayesian regression and neural networks, variational inference, and Markov chain Monte Carlo.
 
-**Textbook:** We wrote [this textbook](https://mogu-lab.github.io/probabilistic-foundations-of-ml/) *especially for this course*.
+**Textbook:** We wrote [this textbook](https://mogu-lab.github.io/probabilistic-foundations-of-ml/) _especially for this course_.
 
-**Approach:** In this course, we take a *"framework-focused"* approach to connect theory to application to ethics---an approach we developed in [this paper](https://arxiv.org/abs/2510.25049). 
+**Approach:** In this course, we take a _"framework-focused"_ approach to connect theory to application to ethics---an approach we developed in [this paper](https://arxiv.org/abs/2510.25049).
 
 **Meeting Times:**
-* Mondays 3:45-5:00pm
-* Wednesdays 2:30-3:20pm
-* Thursdays 3:45-5:00pm
+
+- Mondays 3:45-5:00pm
+- Wednesdays 2:30-3:20pm
+- Thursdays 3:45-5:00pm
 
 **Location:** SCI N207
 
 **Distributions:** Data Literacy, and Mathematical Modeling and Problem Solving.
 
 **Prerequisites:** CS 245 and permission of the instructor.
-
