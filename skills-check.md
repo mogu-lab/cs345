@@ -2,6 +2,15 @@
 
 This course assumes knowledge of the topics and skills listed below, in addition to everything you learned in CS 245. Although you may not have experience with every single one of these, we expect that by satisfying the prerequisites, you can self-learn whatever you're missing prior to the start of the course. **Please make time to go through all of the topics and tutorials below.**
 
+## Reviewing CS 245
+
+We will build on CS 245 from the very first day of class, so please make sure you remember the material well. The best way to review is by *solving problems*, not by re-reading your notes:
+
+- **Redo the practice problems from your exams.** Solve the practice problems for both midterms and the final again, without looking at your old answers. Then, compare your new answers with your old ones.
+- **Redo the later homework.** On the [CS 245 website](https://mogu-lab.github.io/cs245/), start from a fresh copy of the homework on continuous probability, regression, classification, neural networks, and model selection, and redo each one from scratch (you can skip the ethics parts). We'll use all of these topics in CS 345.
+
+If you get stuck, that's a good sign of what to review! Go back to the corresponding chapter of the [textbook](https://mogu-lab.github.io/probabilistic-foundations-of-ml/). And if something still doesn't make sense, please come talk to us.
+
 ## Coding
 
 **Object-Oriented Programming in Python.** In the homework, you'll implement probabilistic models and inference algorithms as Python classes. Before the course starts, you should be comfortable with:
