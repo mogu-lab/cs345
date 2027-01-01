@@ -19,7 +19,7 @@ events:
     day: "28"
     day-of-week: "Thursday"
     topic: "Lab"
-    due: "HW1 by 9pm on Gradescope"
+    due: "HW1 by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSet-bVT3CnpThlGQgmTI70UFjvBoBKFdHNxgI8LfdN-Z2tmXA/viewform?usp=publish-editor) by 10pm"
     released: "HW2"
     pre-class:
 
@@ -43,7 +43,7 @@ events:
     day: "04"
     day-of-week: "Thursday"
     topic: "Factor Analysis (Dimensionality Reduction) [[slides](https://docs.google.com/presentation/d/1PcX_i6a__By40BB2-udb1wRgPgpW7z2hMdqiSf_H7jg/edit?usp=share_link)]"
-    due: "HW2 by 9pm on Gradescope"
+    due: "HW2 by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLScgI9ExQszqcv3wruTib9fvlgchaXuAta1kxFkfeUQMUivW5w/viewform?usp=publish-editor) by 10pm"
     released: "HW3"
     pre-class: "Read corresponding chapter; prepare questions to ask in class."
 
@@ -67,7 +67,7 @@ events:
     day: "11"
     day-of-week: "Thursday"
     topic: "The Ethics of Generative Models in Sociotechnical Systems [[slides](https://docs.google.com/presentation/d/18GT8Ja3d8dEh1E7BAbHMzIbEPSXfA29-LFg2r3-zR20/edit?usp=sharing)]"
-    due: "HW3 by 9pm on Gradescope"
+    due: "HW3 by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSca54NSwcWIfEsFZMKJg3FAYPnm_e3h3vnGHqP5HrFyCzvNQw/viewform?usp=publish-editor) by 10pm"
     released: "HW4"
     pre-class: |
       * Complete **all readings** listed in the corresponding chapter.
@@ -94,7 +94,7 @@ events:
     day: "18"
     day-of-week: "Thursday"
     topic: "Lab"
-    due: "HW4 by 9pm on Gradescope"
+    due: "HW4 by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSc1LSI4sIjKaxSZ0PxL9SR4tb9fjd8isayzqgGCNAF4koh7pQ/viewform?usp=publish-editor) by 10pm"
     released: "HW5"
     pre-class:
 
@@ -118,7 +118,7 @@ events:
     day: "25"
     day-of-week: "Thursday"
     topic: "The Ethics of Uncertainty and Interpretability in Human-AI Systems [[slides](https://docs.google.com/presentation/d/1JVEn6o7QxuD2RZsXzSzTmDPV2sIYkAZc6qiPsYtSNWg/edit?usp=share_link)]"
-    due: "HW5 by 9pm on Gradescope"
+    due: "HW5 by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSeFC5S19WOEF0GcniiGbSRgM8VOqRO4wAw_7jtDGzhCUDbfCQ/viewform?usp=publish-editor) by 10pm"
     released: "HW6"
     pre-class: |
       * Complete **all readings** listed in the corresponding chapter.
@@ -168,7 +168,7 @@ events:
     day: "11"
     day-of-week: "Thursday"
     topic: "Variational Inference for Latent Variable Models"
-    due: "HW6 by 9pm on Gradescope"
+    due: "HW6 by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSfUjT82z61sMzJSIhdgq5X2-QJSI7k29z7tltOX7fk6dXciZw/viewform?usp=publish-editor) by 10pm"
     released: "HW7"
     pre-class: "Read corresponding chapter; prepare questions to ask in class."
 
@@ -192,7 +192,7 @@ events:
     day: "18"
     day-of-week: "Thursday"
     topic: "Lab"
-    due: "HW7 by 9pm on Gradescope"
+    due: "HW7 by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSdQuniQrVVdlh-y0iWCa5cYOXjwskrx2SuOWLQ7JviX4pXFXA/viewform?usp=publish-editor) by 10pm"
     released: "HW8"
     pre-class:
 
@@ -243,7 +243,7 @@ events:
     day: "01"
     day-of-week: "Thursday"
     topic: "Lab"
-    due: "HW8 by 9pm on Gradescope"
+    due: "HW8 by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSfW-llvnMHAaE4WLPt7s_hcwm3PdZpCRlM5s5NkVBl0fOjQlA/viewform?usp=publish-editor) by 10pm"
     released: "HW9"
     pre-class:
 
@@ -267,7 +267,7 @@ events:
     day: "08"
     day-of-week: "Thursday"
     topic: "Lab"
-    due: "HW9 by 9pm on Gradescope"
+    due: "HW9 by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSfej2nNpBWeWbCgM8-WkYlUxoiHrozoJFpcre_3RjKHW1MvOA/viewform?usp=publish-editor) by 10pm"
     released: "HW10"
     pre-class:
 
@@ -317,7 +317,7 @@ events:
     day: "22"
     day-of-week: "Thursday"
     topic: "Class canceled"
-    due: "HW10 by 9pm on Gradescope"
+    due: "HW10 by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSeto1bEwY0AUkz78jA_ZcECpYM95PxWLfxdYbFAtB8zxAktcw/viewform?usp=publish-editor) by 10pm"
     released:
     pre-class:
 
