@@ -29,7 +29,7 @@ We may adapt the course schedule to accommodate your learning!
       <td class="normalday"><span class="date_label date_label_day">28</span><span class="date_label date_label_month">January</span>
         <ul class="day_agenda">
           <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
-          <li><span class="tag due_tag">Due:</span><span>HW1 by 9pm on Gradescope</span></li>
+          <li><span class="tag due_tag">Due:</span><span>HW1 by 9pm on Gradescope, and <a href="https://docs.google.com/forms/d/e/1FAIpQLSet-bVT3CnpThlGQgmTI70UFjvBoBKFdHNxgI8LfdN-Z2tmXA/viewform?usp=publish-editor">this reflection</a> by 10pm</span></li>
           <li><span class="tag released_tag">Released:</span><span>HW2</span></li>
         </ul>
       </td>
@@ -50,7 +50,7 @@ We may adapt the course schedule to accommodate your learning!
         <ul class="day_agenda">
           <li><span class="tag topic_tag">Topic:</span><span>Factor Analysis (Dimensionality Reduction) [<a href="https://docs.google.com/presentation/d/1PcX_i6a__By40BB2-udb1wRgPgpW7z2hMdqiSf_H7jg/edit?usp=share_link">slides</a>]</span></li>
           <li><span class="tag preclass_tag">Pre-Class:</span><span>Read corresponding chapter; prepare questions to ask in class.</span></li>
-          <li><span class="tag due_tag">Due:</span><span>HW2 by 9pm on Gradescope</span></li>
+          <li><span class="tag due_tag">Due:</span><span>HW2 by 9pm on Gradescope, and <a href="https://docs.google.com/forms/d/e/1FAIpQLScgI9ExQszqcv3wruTib9fvlgchaXuAta1kxFkfeUQMUivW5w/viewform?usp=publish-editor">this reflection</a> by 10pm</span></li>
           <li><span class="tag released_tag">Released:</span><span>HW3</span></li>
         </ul>
       </td>
@@ -73,7 +73,7 @@ We may adapt the course schedule to accommodate your learning!
 <li>Complete <strong>all readings</strong> listed in the corresponding chapter.</li>
 <li>Answer the corresponding questions to prepare for class discussions.</li>
 </ul></span></li>
-          <li><span class="tag due_tag">Due:</span><span>HW3 by 9pm on Gradescope</span></li>
+          <li><span class="tag due_tag">Due:</span><span>HW3 by 9pm on Gradescope, and <a href="https://docs.google.com/forms/d/e/1FAIpQLSca54NSwcWIfEsFZMKJg3FAYPnm_e3h3vnGHqP5HrFyCzvNQw/viewform?usp=publish-editor">this reflection</a> by 10pm</span></li>
           <li><span class="tag released_tag">Released:</span><span>HW4</span></li>
         </ul>
       </td>
@@ -94,7 +94,7 @@ We may adapt the course schedule to accommodate your learning!
       <td class="normalday"><span class="date_label date_label_day">18</span><span class="date_label date_label_month">February</span>
         <ul class="day_agenda">
           <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
-          <li><span class="tag due_tag">Due:</span><span>HW4 by 9pm on Gradescope</span></li>
+          <li><span class="tag due_tag">Due:</span><span>HW4 by 9pm on Gradescope, and <a href="https://docs.google.com/forms/d/e/1FAIpQLSc1LSI4sIjKaxSZ0PxL9SR4tb9fjd8isayzqgGCNAF4koh7pQ/viewform?usp=publish-editor">this reflection</a> by 10pm</span></li>
           <li><span class="tag released_tag">Released:</span><span>HW5</span></li>
         </ul>
       </td>
@@ -118,7 +118,7 @@ We may adapt the course schedule to accommodate your learning!
 <li>Complete <strong>all readings</strong> listed in the corresponding chapter.</li>
 <li>Answer the corresponding questions to prepare for class discussions.</li>
 </ul></span></li>
-          <li><span class="tag due_tag">Due:</span><span>HW5 by 9pm on Gradescope</span></li>
+          <li><span class="tag due_tag">Due:</span><span>HW5 by 9pm on Gradescope, and <a href="https://docs.google.com/forms/d/e/1FAIpQLSeFC5S19WOEF0GcniiGbSRgM8VOqRO4wAw_7jtDGzhCUDbfCQ/viewform?usp=publish-editor">this reflection</a> by 10pm</span></li>
           <li><span class="tag released_tag">Released:</span><span>HW6</span></li>
         </ul>
       </td>
@@ -156,7 +156,7 @@ We may adapt the course schedule to accommodate your learning!
         <ul class="day_agenda">
           <li><span class="tag topic_tag">Topic:</span><span>Variational Inference for Latent Variable Models</span></li>
           <li><span class="tag preclass_tag">Pre-Class:</span><span>Read corresponding chapter; prepare questions to ask in class.</span></li>
-          <li><span class="tag due_tag">Due:</span><span>HW6 by 9pm on Gradescope</span></li>
+          <li><span class="tag due_tag">Due:</span><span>HW6 by 9pm on Gradescope, and <a href="https://docs.google.com/forms/d/e/1FAIpQLSfUjT82z61sMzJSIhdgq5X2-QJSI7k29z7tltOX7fk6dXciZw/viewform?usp=publish-editor">this reflection</a> by 10pm</span></li>
           <li><span class="tag released_tag">Released:</span><span>HW7</span></li>
         </ul>
       </td>
@@ -175,7 +175,7 @@ We may adapt the course schedule to accommodate your learning!
       <td class="normalday"><span class="date_label date_label_day">18</span><span class="date_label date_label_month">March</span>
         <ul class="day_agenda">
           <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
-          <li><span class="tag due_tag">Due:</span><span>HW7 by 9pm on Gradescope</span></li>
+          <li><span class="tag due_tag">Due:</span><span>HW7 by 9pm on Gradescope, and <a href="https://docs.google.com/forms/d/e/1FAIpQLSdQuniQrVVdlh-y0iWCa5cYOXjwskrx2SuOWLQ7JviX4pXFXA/viewform?usp=publish-editor">this reflection</a> by 10pm</span></li>
           <li><span class="tag released_tag">Released:</span><span>HW8</span></li>
         </ul>
       </td>
@@ -212,7 +212,7 @@ We may adapt the course schedule to accommodate your learning!
       <td class="normalday new_month"><span class="date_label date_label_day">01</span><span class="date_label date_label_month">April</span>
         <ul class="day_agenda">
           <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
-          <li><span class="tag due_tag">Due:</span><span>HW8 by 9pm on Gradescope</span></li>
+          <li><span class="tag due_tag">Due:</span><span>HW8 by 9pm on Gradescope, and <a href="https://docs.google.com/forms/d/e/1FAIpQLSfW-llvnMHAaE4WLPt7s_hcwm3PdZpCRlM5s5NkVBl0fOjQlA/viewform?usp=publish-editor">this reflection</a> by 10pm</span></li>
           <li><span class="tag released_tag">Released:</span><span>HW9</span></li>
         </ul>
       </td>
@@ -232,7 +232,7 @@ We may adapt the course schedule to accommodate your learning!
       <td class="normalday"><span class="date_label date_label_day">08</span><span class="date_label date_label_month">April</span>
         <ul class="day_agenda">
           <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
-          <li><span class="tag due_tag">Due:</span><span>HW9 by 9pm on Gradescope</span></li>
+          <li><span class="tag due_tag">Due:</span><span>HW9 by 9pm on Gradescope, and <a href="https://docs.google.com/forms/d/e/1FAIpQLSfej2nNpBWeWbCgM8-WkYlUxoiHrozoJFpcre_3RjKHW1MvOA/viewform?usp=publish-editor">this reflection</a> by 10pm</span></li>
           <li><span class="tag released_tag">Released:</span><span>HW10</span></li>
         </ul>
       </td>
@@ -268,7 +268,7 @@ We may adapt the course schedule to accommodate your learning!
       <td class="normalday"><span class="date_label date_label_day">22</span><span class="date_label date_label_month">April</span>
         <ul class="day_agenda">
           <li><span class="tag topic_tag">Topic:</span><span>Class canceled</span></li>
-          <li><span class="tag due_tag">Due:</span><span>HW10 by 9pm on Gradescope</span></li>
+          <li><span class="tag due_tag">Due:</span><span>HW10 by 9pm on Gradescope, and <a href="https://docs.google.com/forms/d/e/1FAIpQLSeto1bEwY0AUkz78jA_ZcECpYM95PxWLfxdYbFAtB8zxAktcw/viewform?usp=publish-editor">this reflection</a> by 10pm</span></li>
         </ul>
       </td>
     </tr>
