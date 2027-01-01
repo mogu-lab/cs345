@@ -202,7 +202,6 @@ We may adapt the course schedule to accommodate your learning!
         <ul class="day_agenda">
           <li><span class="tag topic_tag">Topic:</span><span>Variational Inference for Bayesian Models</span></li>
           <li><span class="tag preclass_tag">Pre-Class:</span><span>Read corresponding chapter; prepare questions to ask in class.</span></li>
-          <li><span class="tag released_tag">Released:</span><span>HW8</span></li>
         </ul>
       </td>
       <td class="normalday"><span class="date_label date_label_day">31</span><span class="date_label date_label_month">March</span>
