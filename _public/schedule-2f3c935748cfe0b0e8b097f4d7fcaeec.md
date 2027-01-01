@@ -176,6 +176,7 @@ We may adapt the course schedule to accommodate your learning!
         <ul class="day_agenda">
           <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
           <li><span class="tag due_tag">Due:</span><span>HW7 by 9pm on Gradescope</span></li>
+          <li><span class="tag released_tag">Released:</span><span>HW8</span></li>
         </ul>
       </td>
     </tr>
@@ -233,6 +234,7 @@ We may adapt the course schedule to accommodate your learning!
         <ul class="day_agenda">
           <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
           <li><span class="tag due_tag">Due:</span><span>HW9 by 9pm on Gradescope</span></li>
+          <li><span class="tag released_tag">Released:</span><span>HW10</span></li>
         </ul>
       </td>
     </tr>
@@ -267,6 +269,7 @@ We may adapt the course schedule to accommodate your learning!
       <td class="normalday"><span class="date_label date_label_day">22</span><span class="date_label date_label_month">April</span>
         <ul class="day_agenda">
           <li><span class="tag topic_tag">Topic:</span><span>Class canceled</span></li>
+          <li><span class="tag due_tag">Due:</span><span>HW10 by 9pm on Gradescope</span></li>
         </ul>
       </td>
     </tr>
