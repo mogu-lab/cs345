@@ -228,7 +228,7 @@ events:
     day-of-week: "Monday"
     topic: "Variational Inference for Bayesian Models"
     due:
-    released: "HW8"
+    released:
     pre-class: "Read corresponding chapter; prepare questions to ask in class."
 
   - month: "March"
