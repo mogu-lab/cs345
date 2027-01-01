@@ -193,7 +193,7 @@ events:
     day-of-week: "Thursday"
     topic: "Lab"
     due: "HW7 by 9pm on Gradescope"
-    released:
+    released: "HW8"
     pre-class:
 
   - month: "March"
@@ -252,7 +252,7 @@ events:
     day-of-week: "Monday"
     topic: "Sampling-based Inference for Bayesian Models"
     due:
-    released:
+    released: 
     pre-class: "Read corresponding chapter; prepare questions to ask in class."
 
   - month: "April"
@@ -268,7 +268,7 @@ events:
     day-of-week: "Thursday"
     topic: "Lab"
     due: "HW9 by 9pm on Gradescope"
-    released:
+    released: "HW10"
     pre-class:
 
   - month: "April"
@@ -317,7 +317,7 @@ events:
     day: "22"
     day-of-week: "Thursday"
     topic: "Class canceled"
-    due:
+    due: "HW10 by 9pm on Gradescope"
     released:
     pre-class:
 
